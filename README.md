@@ -1,7 +1,11 @@
-[//]: # (Not working for the moment)
-[//]: # (<div>)
-[//]: # (  <img src="https://github-readme-stats.vercel.app/api?username=markuslw&rank_icon=github&hide=contribs,prs&bg_color=30,e96443,904e95&title_color=fff&text_color=fff" />)
-[//]: # (</div>)
+<p align="center">
+  <img src="profile/stats.svg" alt="GitHub stats" width="49%">
+</p>
+
+<p align="center">
+  <img src="profile/wakatime.svg" alt="WakaTime stats" width="49%">
+  <img src="profile/top-langs.svg" alt="Top languages" width="49%">
+</p>
 
 ### Languages & markup
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
@@ -62,33 +66,3 @@
 ![Portainer](https://img.shields.io/badge/portainer-%2313BEF9.svg?style=for-the-badge&logo=portainer&logoColor=white)
 ![tmux](https://img.shields.io/badge/tmux-%23000000?style=for-the-badge&logo=tmux&logoColor=%231BB91F)
 ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white)
-
-<br />
-<br />
-
-### Statistics (since November 2024)
-
-<table>
-  <tr>
-    <td><img src="https://wakatime.com/share/@markuslw/03c0251e-6e92-4475-bcb3-c6cf5548a879.svg" width="999"/></td>
-    <td><img src="https://wakatime.com/share/@markuslw/e5714a26-970c-4953-bd15-520b725e63d5.svg" width="999"/></td>
-  </tr>
-  <tr>
-    <td><img src="https://wakatime.com/share/@markuslw/e6cdc8b3-4e0b-48b9-921d-1b91dee84cd8.svg" width="999"/></td>
-    <td><img src="https://wakatime.com/share/@markuslw/e5aa363e-6a4c-4d28-9200-d961d480f432.svg" width="999"/></td>
-  </tr>
-</table>
-
-[//]: # (Not working for the moment)
-[//]: # (<table cellspacing="0" cellpadding="0" border="0">)
-[//]: # (  <tr>)
-[//]: # (    <td valign="top" align="center">)
-[//]: # (      <h2>Public repos</h2>)
-[//]: # (      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=markuslw&langs_count=8&theme=radical" />)
-[//]: # (    </td>)
-[//]: # (    <td valign="top" align="center">)
-[//]: # (      <h2>Overall</h2>)
-[//]: # (      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=markuslw&layout=compact&theme=radical" />)
-[//]: # (    </td>)
-[//]: # (  </tr>)
-[//]: # (</table>)
